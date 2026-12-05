@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+class Employee
+{
+public:
+    // Constructor
+    Employee()
+    {
+        cout << "Employee record created successfully." << endl;
+    }
+
+    // Destructor
+    ~Employee()
+    {
+        cout << "Employee record removed from memory." << endl;
+    }
+};
+
+int main()
+{
+    cout << "Processing started..." << endl;
+
+    {
+        Employee e1;
+        Employee e2;
+    }  // Objects are automatically destroyed here
+
+    cout << "Processing completed." << endl;
+
+    return 0;
+}

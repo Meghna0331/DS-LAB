@@ -1,0 +1,37 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int book[5];
+	int temp;
+	
+	cout << "Enter Ids of 5 library books:\n ";
+	
+	for (int i = 0; i < 5; i++)
+	{
+		cin >> book[i];
+	}
+	
+	for (int i = 0; i < 4; i++)
+	{
+		for (int j = 0; j < 4; j++)
+		{
+			if (book[j]>book[j+1])
+			{
+				temp = book[j];
+				book[j] = book[j+1];
+				book[j+1] = temp;
+			}
+		}
+	}
+	
+	cout << "\nBook IDs in Ascending Order:\n";
+	
+	for (int i = 0; i < 5; i++)
+	{
+		cout << book[i] << " ";
+	}
+	
+	return 0;
+}
